@@ -1,0 +1,8 @@
+{
+  "name": "media-pause",
+  "description": "Pauses whatever is playing on your Mac (Spotify, Music, browser tabs) when Claude Code needs your input and you're not looking — permission prompts pause instantly, finished turns pause after 60s of inactivity. Requires: brew install media-control. macOS only.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Ovidijus Narkevicius"
+  }
+}

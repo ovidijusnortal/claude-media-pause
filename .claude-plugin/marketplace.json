@@ -1,0 +1,13 @@
+{
+  "name": "claude-media-pause",
+  "owner": {
+    "name": "Ovidijus Narkevicius"
+  },
+  "plugins": [
+    {
+      "name": "media-pause",
+      "source": "./",
+      "description": "Auto-pause Mac media playback when Claude Code needs your input and the window isn't focused."
+    }
+  ]
+}
