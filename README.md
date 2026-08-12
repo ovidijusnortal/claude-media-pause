@@ -8,9 +8,13 @@ widget) when Claude Code needs your attention and you're not looking at it.
 
 | Event | What happens |
 |---|---|
-| Permission prompt or notification | Pauses instantly — but only if the app hosting the session (terminal or Claude desktop app) is **not** the frontmost window |
+| Permission prompt or notification | Pauses after **30 seconds** — only if the prompt is still unanswered and the app hosting the session (terminal or Claude desktop app) is **not** the frontmost window at that moment. Brief window-switching won't pause. |
 | A turn finishes (Claude waits for your next prompt) | Pauses after **60 seconds** with no new prompt from you, and only if the window is still unfocused at that moment |
-| You submit a prompt | Any pending idle-pause timer is cancelled |
+| You submit a prompt, or a tool starts/finishes running | Any pending pause timer is cancelled |
+
+Known edge: if you approve a prompt and the tool then runs longer than 30s while
+you're in another window, the timer from that prompt still fires (nothing signals
+"approved" until the tool finishes).
 
 It only ever pauses active playback — it never starts or resumes media.
 
